@@ -6,7 +6,7 @@ I build autonomous security workflows, enterprise remediation tooling, and secur
 
 ## Featured Projects
 
-- **[Azure API Gateway](https://github.com/gabriel-wolf/azure-api-gateway)** — Terraform-managed Azure API Management infrastructure featuring centralized API security, managed identity authentication, Key Vault integration, granular access controls, and Application Insights monitoring.
+- **[Azure Identity Security API Gateway](https://github.com/gabriel-wolf/azure-api-gateway)** — Terraform-managed Azure API Management infrastructure featuring centralized API security, managed identity authentication, Key Vault integration, granular access controls, and Application Insights monitoring.
 - **[Azure Identity Response Platform](https://github.com/gabriel-wolf/azure-identity-security-response)** — Production enterprise identity security platform built with Python and Azure, delivering automated account remediation, VIP safeguards, and ServiceNow integration.
 - **[Automated IR Playbooks](https://github.com/gabriel-wolf/soar-playbook-library)** — Azure Logic Apps and Microsoft Sentinel playbooks for automated incident response, host isolation, and alert triage.
 - **[AD-to-Qualys Automation](https://github.com/gabriel-wolf/ad-to-qualys)** — PowerShell automation that synchronizes Active Directory groups with Qualys Patch Management targeting.
