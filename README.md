@@ -1,6 +1,6 @@
 # Gabriel Wolf
 
-Security Engineer focused on **security automation and AI security**.
+Security Engineer focused on **security architecture and AI security**.
 
 I build autonomous security workflows, enterprise remediation tooling, and secure AI integrations.
 
