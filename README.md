@@ -8,7 +8,7 @@ I build autonomous security workflows, enterprise remediation tooling, and secur
 
 - **[Azure Identity API Gateway](https://github.com/gabriel-wolf/azure-api-gateway)** — Terraform-managed Azure API Management infrastructure featuring centralized API security, managed identity authentication, Key Vault integration, granular access controls, and Application Insights monitoring.
 - **[Azure Identity Response Platform](https://github.com/gabriel-wolf/azure-identity-security-response)** — Production enterprise identity security platform built with Python and Azure, delivering automated account remediation, VIP safeguards, and ServiceNow integration.
-- **[AD-to-Qualys Automation](https://github.com/gabriel-wolf/ad-to-qualys)** — PowerShell automation that synchronizes Active Directory groups with Qualys Patch Management targeting.
+- **[Automated Qualys PM Onboarding](https://github.com/gabriel-wolf/ad-to-qualys)** — PowerShell automation that synchronizes Active Directory groups with Qualys Patch Management targeting.
 - **[Automated IR Playbooks](https://github.com/gabriel-wolf/soar-playbook-library)** — Azure Logic Apps and Microsoft Sentinel playbooks for automated incident response, host isolation, and alert triage.
 - **[Email Quarantine Remediation](https://github.com/gabriel-wolf/quarantine-campaign-remediation)** — Automates the detection, analyst review, release, ticketing, and optional allowlisting of legitimate email campaigns quarantined for DMARC failure.
 - **[Phishing Agent Remediation](https://github.com/gabriel-wolf/phishing-agent-remediation)** — Azure Logic App extending Microsoft Security Copilot’s Phishing Triage Agent into campaign-wide remediation of related emails, senders, attachments, and URLs.
