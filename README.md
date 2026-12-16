@@ -4,7 +4,7 @@ Security Engineer focused on **security automation and AI security**.
 
 I build autonomous security workflows, enterprise remediation tooling, and secure AI integrations.
 
-## Featured Projects
+## Enterprise Projects
 
 - **[Azure Identity API Gateway](https://github.com/gabriel-wolf/azure-api-gateway)** — Terraform-managed Azure API Management infrastructure featuring centralized API security, managed identity authentication, Key Vault integration, granular access controls, and Application Insights monitoring.
 - **[Azure Identity Response Platform](https://github.com/gabriel-wolf/azure-identity-security-response)** — Production enterprise identity security platform built with Python and Azure, delivering automated account remediation, VIP safeguards, and ServiceNow integration.
